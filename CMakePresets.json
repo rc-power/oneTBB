@@ -1,0 +1,25 @@
+{
+  "version": 4,
+  "include": [
+    "../CMakePresets.json"
+  ],
+  "configurePresets": [
+    {
+      "inherits": "linux-base",
+      "name": "default",
+      "cacheVariables": {
+        "TBB_TEST": "OFF",
+        "TBBMALLOC_BUILD": "OFF",
+        "TBBMALLOC_PROXY_BUILD": "OFF",
+        "BUILD_SHARED_LIBS": "OFF"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+        "name": "default",
+        "cleanFirst": true,
+        "configurePreset": "default"
+    }
+  ]
+}
